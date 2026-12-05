@@ -20,9 +20,7 @@ Across the evaluated models, tree-based ensemble classifiers demonstrated superi
 
 ## Tech Stack
 - Language: Python
-- 
 - Environment: Google Colab
-- 
 - Libraries: Pandas, NumPy, Scikit-Learn, XGBoost, Matplotlib, Seaborn
 
 ## Future Work
