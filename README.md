@@ -23,6 +23,12 @@ Across the evaluated models, tree-based ensemble classifiers demonstrated superi
 - Environment: Google Colab
 - Libraries: Pandas, NumPy, Scikit-Learn, XGBoost, Matplotlib, Seaborn
 
+## How to Run
+1. Open the repository.
+2. Upload the .ipynb file to Google Colab.
+3. Upload the CSV files (diabetes.csv and diabetes_prediction_dataset.csv) to the same environment.
+4. Run all code cells.
+
 ## Future Work
 - Deploying the predictive pipeline using lightweight web frameworks such as Streamlit
 - Incorporating a wider range of clinical features to further enhance model generalizability.
